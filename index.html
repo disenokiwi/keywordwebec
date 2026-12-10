@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Seguridad: solo se carga contenido del propio sitio. (En Vercel se refuerza con los encabezados de vercel.json.) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- Sitio de prueba: que Google no lo indexe. Quitar al publicar el sitio final. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Keyword · Inicio</title>
+<meta name="description" content="Keyword, consultora de asuntos públicos y comunicación estratégica.">
+<meta name="theme-color" content="#050505">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta property="og:site_name" content="Keyword">
+<meta property="og:title" content="Keyword · Transformamos la coyuntura en oportunidades">
+<meta property="og:description" content="Consultora de asuntos públicos y comunicación estratégica.">
+<link rel="icon" href="assets/favicon-lavender.png" type="image/png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="kw">
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><symbol id="kw-ast" viewBox="0 0 760.6 805.3"><path d="M739.3,259.1l-56.7-89.9c-1.7-2.7-5.3-3.6-8.1-2l-240.4,140.2,2.8-279.7c0-1.6-.6-3.1-1.7-4.3-1.1-1.1-2.7-1.8-4.3-1.8h-103.9c-1.6,0-3.1.6-4.2,1.8-1.1,1.1-1.8,2.7-1.8,4.3l.6,276.3L81.8,165.7c-1.4-.8-3-1-4.6-.6-1.5.4-2.8,1.4-3.6,2.8l-50.8,88.2c-1.7,2.9-.7,6.5,2.2,8.2l239.7,138.1L23.4,539.2c-1.4.8-2.5,2.2-2.9,3.8-.4,1.6-.1,3.3.7,4.7l56.7,89.9c1.7,2.7,5.3,3.6,8.1,2l237-139.2.6,277.4c0,3.3,2.7,6,6,6h103.9c1.6,0,3.1-.6,4.3-1.8,1.1-1.1,1.8-2.7,1.7-4.3l-1.5-278.3,240.7,141.6c1.4.8,3,1,4.6.6,1.5-.4,2.9-1.4,3.7-2.8l50.8-88.2c.8-1.4,1-3,.6-4.6s-1.4-2.9-2.8-3.6l-241-135.9,242.6-138.9c1.4-.8,2.4-2.2,2.8-3.8s.1-3.3-.7-4.7Z"/></symbol></svg>
+
+<nav class="nav" id="nav" aria-label="Principal">
+  <a class="nav__logo" href="#inicio"><img src="assets/keyword-blanco.svg" alt="Keyword" width="124" height="54"></a>
+  <ul id="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="sobre-keyword.html">Somos Keyword</a></li>
+    <li class="nav__m"><a href="index.html#contacto">Contáctanos</a></li>
+  </ul>
+  <div class="nav__end">
+  <a class="btn btn--light" href="#contacto">Contáctanos</a>
+  </div>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links">Menú</button>
+</nav>
+
+<header class="hero hero--video" id="inicio">
+  <div class="hv__media" aria-hidden="true">
+    <video class="hv__video" id="hero-video" muted loop playsinline preload="none" poster="assets/video-keyword-poster.jpg" width="1280" height="720" data-src-lg="assets/hero-video-1280.mp4" data-src-sm="assets/hero-video-720.mp4"></video>
+  </div>
+  <div class="hv__content">
+    <div class="hv__main">
+      <h1>Transformamos la coyuntura <span>en oportunidades.</span></h1>
+    </div>
+    <div class="hv__side">
+      <p class="hero__lead">Creemos en el sector privado como motor del desarrollo. Por eso trabajamos para que las empresas entiendan su entorno, se anticipen y participen con voz propia en los temas que definen su futuro.</p>
+      <div class="hero__cta">
+        <a class="btn btn--light" href="#servicios">Ver nuestros servicios</a>
+      </div>
+    </div>
+  </div>
+  <div class="hv__bar">
+    <button class="hv__toggle" id="hero-toggle" type="button" aria-pressed="false" hidden>
+      <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z"/></svg>
+      <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5l9 5.5-9 5.5z"/></svg>
+      <span>Pausar video</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- Servicios: tres frentes -->
+  <section class="sec about" id="nosotros">
+    <div class="reveal">
+      <p class="big" data-words>Analizamos el entorno político, económico y normativo que impacta el negocio de las empresas y diseñamos la comunicación estratégica para gestionarlo. Expertos en Asuntos Públicos y Comunicación Estratégica.</p>
+      <a class="link" href="sobre-keyword.html">Conoce más</a>
+    </div>
+    <figure class="about__photo reveal">
+      <img src="assets/nosotros-ejecutiva-1200.jpg" srcset="assets/nosotros-ejecutiva-1200.jpg 1200w, assets/nosotros-ejecutiva-2400.jpg 2400w" sizes="(max-width:900px) 100vw, 45vw" width="1200" height="675" alt="Ejecutiva mirando por la ventana con edificios iluminados de noche" loading="lazy">
+    </figure>
+  </section>
+  <section class="sec services" id="servicios" aria-labelledby="srv-title">
+    <div class="services__head reveal">
+      <h2 class="label" id="srv-title">Nuestros servicios</h2>
+    </div>
+  <ul class="frases">
+    <li class="frase frase--1"><a href="servicios.html#informacion-estrategica">
+      <span class="frase__svc">Inteligencia del&nbsp;Entorno</span>
+      <span class="frase__txt">Leemos el entorno para anticipar riesgos y convertir oportunidades en decisiones estratégicas.</span>
+      <span class="frase__tags">Inteligencia legislativa · Inteligencia política · Inteligencia económica</span>
+      <span class="frase__img dg dg--mini" aria-hidden="true"><svg viewBox="0 0 592 540" fill="none"><rect class="l" pathLength="1" x="1.0" y="1.0" width="590.0" height="538.0" rx="18"/><path class="f" pathLength="1" d="M1.0 276.0L591.0 276.0"/><path class="f" pathLength="1" d="M296.0 276.0L296.0 539.0"/><g transform="translate(61 0)"><circle class="l" pathLength="1" cx="157.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="162.9" cy="194.2" r="6.2"/><circle class="l" pathLength="1" cx="179.8" cy="168.8" r="6.2"/><circle class="a r" pathLength="1" cx="205.2" cy="151.9" r="6.2"/><circle class="a r" pathLength="1" cx="235.0" cy="146.0" r="6.2"/><circle class="a r" pathLength="1" cx="264.8" cy="151.9" r="6.2"/><circle class="l" pathLength="1" cx="290.2" cy="168.8" r="6.2"/><circle class="l" pathLength="1" cx="307.1" cy="194.2" r="6.2"/><circle class="l" pathLength="1" cx="313.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="129.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="132.6" cy="196.6" r="6.2"/><circle class="l" pathLength="1" cx="143.2" cy="171.0" r="6.2"/><circle class="l" pathLength="1" cx="160.0" cy="149.0" r="6.2"/><circle class="l" pathLength="1" cx="182.0" cy="132.2" r="6.2"/><circle class="a r" pathLength="1" cx="207.6" cy="121.6" r="6.2"/><circle class="a r" pathLength="1" cx="235.0" cy="118.0" r="6.2"/><circle class="a r" pathLength="1" cx="262.4" cy="121.6" r="6.2"/><circle class="l" pathLength="1" cx="288.0" cy="132.2" r="6.2"/><circle class="l" pathLength="1" cx="310.0" cy="149.0" r="6.2"/><circle class="l" pathLength="1" cx="326.8" cy="171.0" r="6.2"/><circle class="l" pathLength="1" cx="337.4" cy="196.6" r="6.2"/><circle class="l" pathLength="1" cx="341.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="101.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="103.9" cy="196.1" r="6.2"/><circle class="l" pathLength="1" cx="112.6" cy="169.5" r="6.2"/><circle class="l" pathLength="1" cx="126.6" cy="145.2" r="6.2"/><circle class="l" pathLength="1" cx="145.3" cy="124.4" r="6.2"/><circle class="l" pathLength="1" cx="168.0" cy="108.0" r="6.2"/><circle class="a r" pathLength="1" cx="193.6" cy="96.6" r="6.2"/><circle class="a r" pathLength="1" cx="221.0" cy="90.7" r="6.2"/><circle class="a r" pathLength="1" cx="249.0" cy="90.7" r="6.2"/><circle class="a r" pathLength="1" cx="276.4" cy="96.6" r="6.2"/><circle class="l" pathLength="1" cx="302.0" cy="108.0" r="6.2"/><circle class="l" pathLength="1" cx="324.7" cy="124.4" r="6.2"/><circle class="l" pathLength="1" cx="343.4" cy="145.2" r="6.2"/><circle class="l" pathLength="1" cx="357.4" cy="169.5" r="6.2"/><circle class="l" pathLength="1" cx="366.1" cy="196.1" r="6.2"/><circle class="l" pathLength="1" cx="369.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="73.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="75.2" cy="197.3" r="6.2"/><circle class="l" pathLength="1" cx="81.8" cy="171.4" r="6.2"/><circle class="l" pathLength="1" cx="92.5" cy="146.9" r="6.2"/><circle class="l" pathLength="1" cx="107.2" cy="124.5" r="6.2"/><circle class="l" pathLength="1" cx="125.3" cy="104.8" r="6.2"/><circle class="l" pathLength="1" cx="146.4" cy="88.4" r="6.2"/><circle class="a r" pathLength="1" cx="169.9" cy="75.6" r="6.2"/><circle class="a r" pathLength="1" cx="195.2" cy="67.0" r="6.2"/><circle class="a r" pathLength="1" cx="221.6" cy="62.6" r="6.2"/><circle class="a r" pathLength="1" cx="248.4" cy="62.6" r="6.2"/><circle class="a r" pathLength="1" cx="274.8" cy="67.0" r="6.2"/><circle class="a r" pathLength="1" cx="300.1" cy="75.6" r="6.2"/><circle class="l" pathLength="1" cx="323.6" cy="88.4" r="6.2"/><circle class="l" pathLength="1" cx="344.7" cy="104.8" r="6.2"/><circle class="l" pathLength="1" cx="362.8" cy="124.5" r="6.2"/><circle class="l" pathLength="1" cx="377.5" cy="146.9" r="6.2"/><circle class="l" pathLength="1" cx="388.2" cy="171.4" r="6.2"/><circle class="l" pathLength="1" cx="394.8" cy="197.3" r="6.2"/><circle class="l" pathLength="1" cx="397.0" cy="224.0" r="6.2"/><circle class="l" pathLength="1" cx="235.0" cy="216.0" r="22.0"/><path class="l" pathLength="1" d="M193.0 242.0L277.0 242.0"/></g><rect class="f" pathLength="1" x="105.0" y="322.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="135.0" y="322.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="165.0" y="322.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="195.0" y="322.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="225.0" y="322.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="45.0" y="358.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="75.0" y="358.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="105.0" y="358.0" width="22.0" height="26.0" rx="5"/><rect class="a s" pathLength="1" x="135.0" y="358.0" width="22.0" height="26.0" rx="5"/><circle class="a r" pathLength="1" cx="146.0" cy="371.0" r="3.0"/><rect class="f" pathLength="1" x="165.0" y="358.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="195.0" y="358.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="225.0" y="358.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="45.0" y="394.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="75.0" y="394.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="105.0" y="394.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="135.0" y="394.0" width="22.0" height="26.0" rx="5"/><rect class="a s" pathLength="1" x="165.0" y="394.0" width="22.0" height="26.0" rx="5"/><circle class="a r" pathLength="1" cx="176.0" cy="407.0" r="3.0"/><rect class="f" pathLength="1" x="195.0" y="394.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="225.0" y="394.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="45.0" y="430.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="75.0" y="430.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="105.0" y="430.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="135.0" y="430.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="165.0" y="430.0" width="22.0" height="26.0" rx="5"/><rect class="a s" pathLength="1" x="195.0" y="430.0" width="22.0" height="26.0" rx="5"/><circle class="a r" pathLength="1" cx="206.0" cy="443.0" r="3.0"/><rect class="f" pathLength="1" x="225.0" y="430.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="45.0" y="466.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="75.0" y="466.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="105.0" y="466.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="135.0" y="466.0" width="22.0" height="26.0" rx="5"/><rect class="f" pathLength="1" x="165.0" y="466.0" width="22.0" height="26.0" rx="5"/><path class="f" pathLength="1" d="M444.0 378.0L473.4 395.0L473.4 429.0L444.0 446.0L414.6 429.0L414.6 395.0Z"/><path class="f" pathLength="1" d="M444.0 348.0L499.4 380.0L499.4 444.0L444.0 476.0L388.6 444.0L388.6 380.0Z"/><path class="l" pathLength="1" d="M444.0 318.0L525.4 365.0L525.4 459.0L444.0 506.0L362.6 459.0L362.6 365.0Z"/><path class="f" pathLength="1" d="M444.0 412.0L444.0 318.0"/><path class="f" pathLength="1" d="M444.0 412.0L525.4 365.0"/><path class="f" pathLength="1" d="M444.0 412.0L525.4 459.0"/><path class="f" pathLength="1" d="M444.0 412.0L444.0 506.0"/><path class="f" pathLength="1" d="M444.0 412.0L362.6 459.0"/><path class="f" pathLength="1" d="M444.0 412.0L362.6 365.0"/><path class="a s" pathLength="1" d="M444.0 330.0L489.0 386.0L504.6 447.0L444.0 452.0L376.5 451.0L393.8 383.0Z"/><circle class="a r" pathLength="1" cx="444.0" cy="330.0" r="3.2"/><circle class="a r" pathLength="1" cx="489.0" cy="386.0" r="3.2"/><circle class="a r" pathLength="1" cx="504.6" cy="447.0" r="3.2"/><circle class="a r" pathLength="1" cx="444.0" cy="452.0" r="3.2"/><circle class="a r" pathLength="1" cx="376.5" cy="451.0" r="3.2"/><circle class="a r" pathLength="1" cx="393.8" cy="383.0" r="3.2"/></svg></span>
+    </a></li>
+    <li class="frase frase--2"><a href="servicios.html#asuntos-publicos">
+      <span class="frase__svc">Asuntos Públicos</span>
+      <span class="frase__txt">Diseñamos estrategias para conectar con stakeholders e incidir en el entorno.</span>
+      <span class="frase__tags">Inteligencia de actores · Auditoría de percepción · Estrategia de incidencia · Relacionamiento con propósito · Preparación institucional · Medición de impacto</span>
+      <span class="frase__img dg dg--mini" aria-hidden="true"><svg viewBox="64 34 712 512" fill="none"><path class="l d" pathLength="1" d="M697.0 155.2Q676.8 111.6 588.1 92.0"/><path class="l d" pathLength="1" d="M251.9 92.0Q163.2 111.6 143.0 155.2"/><path class="l d" pathLength="1" d="M140.8 417.0Q163.2 460.8 243.4 471.9"/><path class="l d" pathLength="1" d="M588.7 472.9Q676.8 460.8 697.4 420.5"/><path class="a" pathLength="1" d="M498.7 259.1L550.9 244.0"/><path class="a" pathLength="1" d="M620.6 223.7L672.8 208.6"/><rect class="a" pathLength="1" x="553.8" y="224.8" width="64.0" height="18.0" rx="9"/><path class="f" pathLength="1" d="M567.8 233.8L603.8 233.8"/><path class="a" pathLength="1" d="M506.6 260.8L498.7 259.1M504.4 253.5L498.7 259.1"/><circle class="a s" pathLength="1" cx="716.0" cy="196.0" r="38.0"/><path class="a" pathLength="1" d="M701.4 190.8L716.0 180.5L730.6 190.8Z"/><path class="a" pathLength="1" d="M701.4 209.2L730.6 209.2"/><path class="a" pathLength="1" d="M706.1 190.8L706.1 209.2"/><path class="a" pathLength="1" d="M716.0 190.8L716.0 209.2"/><path class="a" pathLength="1" d="M725.9 190.8L725.9 209.2"/><path class="l" pathLength="1" d="M685.6 249.0L746.4 249.0"/><path class="f" pathLength="1" d="M697.0 259.0L735.0 259.0"/><path class="l" pathLength="1" d="M465.5 213.8L531.5 114.8"/><path class="l" pathLength="1" d="M472.6 210.1L465.5 213.8M466.2 205.8L465.5 213.8"/><circle class="l" pathLength="1" cx="552.0" cy="84.0" r="30.0"/><rect class="l" pathLength="1" x="542.3" y="75.4" width="19.3" height="17.1" rx="3"/><rect class="l" pathLength="1" x="545.3" y="78.8" width="6.0" height="5.2" rx="1"/><path class="l" pathLength="1" d="M553.9 79.5L558.7 79.5"/><path class="l" pathLength="1" d="M553.9 83.3L558.7 83.3"/><path class="l" pathLength="1" d="M545.3 87.7L558.7 87.7"/><path class="l" pathLength="1" d="M528.0 129.0L576.0 129.0"/><path class="f" pathLength="1" d="M537.0 139.0L567.0 139.0"/><path class="l" pathLength="1" d="M374.5 213.8L308.5 114.8"/><path class="l" pathLength="1" d="M373.8 205.8L374.5 213.8M367.4 210.1L374.5 213.8"/><circle class="l" pathLength="1" cx="288.0" cy="84.0" r="30.0"/><circle class="l" pathLength="1" cx="288.0" cy="78.4" r="5.6"/><path class="l" pathLength="1" d="M277.2 95.2A10.8 9.3 0 0 1 298.8 95.2"/><path class="l" pathLength="1" d="M264.0 129.0L312.0 129.0"/><path class="f" pathLength="1" d="M273.0 139.0L303.0 139.0"/><path class="a" pathLength="1" d="M341.3 259.1L289.1 244.0"/><path class="a" pathLength="1" d="M219.4 223.7L167.2 208.6"/><rect class="a" pathLength="1" x="222.2" y="224.8" width="64.0" height="18.0" rx="9"/><path class="f" pathLength="1" d="M236.2 233.8L272.2 233.8"/><path class="a" pathLength="1" d="M335.6 253.5L341.3 259.1M333.4 260.8L341.3 259.1"/><circle class="a s" pathLength="1" cx="124.0" cy="196.0" r="38.0"/><circle class="a" pathLength="1" cx="113.2" cy="192.7" r="3.4"/><path class="a" pathLength="1" d="M107.1 207.8A6.1 6.4 0 0 1 119.3 207.8"/><circle class="a" pathLength="1" cx="134.8" cy="192.7" r="3.4"/><path class="a" pathLength="1" d="M128.7 207.8A6.1 6.4 0 0 1 140.9 207.8"/><circle class="a" pathLength="1" cx="124.0" cy="189.9" r="4.7"/><path class="a" pathLength="1" d="M115.5 207.8A8.5 9.0 0 0 1 132.5 207.8"/><path class="l" pathLength="1" d="M93.6 249.0L154.4 249.0"/><path class="f" pathLength="1" d="M105.0 259.0L143.0 259.0"/><path class="l" pathLength="1" d="M342.5 308.7L159.0 371.9"/><path class="l" pathLength="1" d="M334.6 307.4L342.5 308.7M337.1 314.6L342.5 308.7"/><circle class="l" pathLength="1" cx="124.0" cy="384.0" r="30.0"/><rect class="l" pathLength="1" x="116.6" y="372.5" width="14.9" height="22.3" rx="2"/><path class="l" pathLength="1" d="M119.9 377.7L122.5 377.7"/><path class="l" pathLength="1" d="M125.5 377.7L128.1 377.7"/><path class="l" pathLength="1" d="M119.9 382.9L122.5 382.9"/><path class="l" pathLength="1" d="M125.5 382.9L128.1 382.9"/><path class="l" pathLength="1" d="M119.9 388.1L122.5 388.1"/><path class="l" pathLength="1" d="M125.5 388.1L128.1 388.1"/><path class="l" pathLength="1" d="M100.0 429.0L148.0 429.0"/><path class="f" pathLength="1" d="M109.0 439.0L139.0 439.0"/><path class="a" pathLength="1" d="M374.2 350.0L352.0 383.0"/><path class="a" pathLength="1" d="M335.4 407.7L313.1 440.7"/><rect class="a" pathLength="1" x="311.7" y="386.3" width="64.0" height="18.0" rx="9"/><path class="f" pathLength="1" d="M325.7 395.3L361.7 395.3"/><path class="a" pathLength="1" d="M367.1 353.7L374.2 350.0M373.5 358.0L374.2 350.0"/><circle class="a s" pathLength="1" cx="288.0" cy="478.0" r="38.0"/><path class="a" pathLength="1" d="M273.4 472.8L288.0 462.5L302.6 472.8Z"/><path class="a" pathLength="1" d="M273.4 491.2L302.6 491.2"/><path class="a" pathLength="1" d="M278.1 472.8L278.1 491.2"/><path class="a" pathLength="1" d="M288.0 472.8L288.0 491.2"/><path class="a" pathLength="1" d="M297.9 472.8L297.9 491.2"/><path class="l" pathLength="1" d="M257.6 531.0L318.4 531.0"/><path class="f" pathLength="1" d="M269.0 541.0L307.0 541.0"/><path class="l" pathLength="1" d="M465.8 350.0L531.3 447.3"/><path class="l" pathLength="1" d="M466.5 358.0L465.8 350.0M472.9 353.7L465.8 350.0"/><circle class="l" pathLength="1" cx="552.0" cy="478.0" r="30.0"/><circle class="l" pathLength="1" cx="543.4" cy="475.4" r="2.7"/><path class="l" pathLength="1" d="M538.6 487.3A4.8 5.1 0 0 1 548.3 487.3"/><circle class="l" pathLength="1" cx="560.6" cy="475.4" r="2.7"/><path class="l" pathLength="1" d="M555.7 487.3A4.8 5.1 0 0 1 565.4 487.3"/><circle class="l" pathLength="1" cx="552.0" cy="473.2" r="3.7"/><path class="l" pathLength="1" d="M545.3 487.3A6.7 7.1 0 0 1 558.7 487.3"/><path class="l" pathLength="1" d="M528.0 523.0L576.0 523.0"/><path class="f" pathLength="1" d="M537.0 533.0L567.0 533.0"/><path class="l" pathLength="1" d="M497.5 308.7L677.2 370.6"/><path class="l" pathLength="1" d="M502.9 314.6L497.5 308.7M505.4 307.4L497.5 308.7"/><circle class="l" pathLength="1" cx="716.0" cy="384.0" r="34.0"/><circle class="l" pathLength="1" cx="716.0" cy="377.7" r="6.3"/><path class="l" pathLength="1" d="M703.8 396.6A12.2 10.5 0 0 1 728.2 396.6"/><path class="l" pathLength="1" d="M688.8 433.0L743.2 433.0"/><path class="f" pathLength="1" d="M699.0 443.0L733.0 443.0"/><circle class="a s" pathLength="1" cx="420.0" cy="282.0" r="60.0"/><circle class="l d" pathLength="1" cx="420.0" cy="282.0" r="74.0"/><circle class="a" pathLength="1" cx="420.0" cy="271.2" r="10.8"/><path class="a" pathLength="1" d="M399.1 303.6A20.9 18.0 0 0 1 440.9 303.6"/></svg></span>
+    </a></li>
+    <li class="frase frase--3"><a href="servicios.html#comunicacion-estrategica">
+      <span class="frase__svc">Comunicación Estratégica</span>
+      <span class="frase__txt">Construimos reputación y relaciones de confianza con las audiencias que importan.</span>
+      <span class="frase__tags">Comunicación Corporativa · Comunicación de Marca e Influencer Marketing · Comunicación de Crisis · Comunicación Interna · Comunicación Digital</span>
+      <span class="frase__img dg dg--mini" aria-hidden="true"><svg viewBox="10 20 562 460" fill="none"><circle class="a s" pathLength="1" cx="290.0" cy="250.0" r="52.0"/><circle class="l d" pathLength="1" cx="290.0" cy="250.0" r="92.0"/><circle class="f" pathLength="1" cx="290.0" cy="250.0" r="132.0"/><circle class="f" pathLength="1" cx="290.0" cy="250.0" r="172.0"/><circle class="a" pathLength="1" cx="290.0" cy="240.4" r="9.6"/><path class="a" pathLength="1" d="M271.4 269.2A18.6 16.0 0 0 1 308.6 269.2"/><path class="l n" pathLength="1" d="M34 60H196A14 14 0 0 1 210 74V130A14 14 0 0 1 196 144H176L176 164L154 144H34A14 14 0 0 1 20 130V74A14 14 0 0 1 34 60Z"/><path class="f" pathLength="1" d="M40.0 84.0L190.0 84.0"/><path class="f" pathLength="1" d="M40.0 102.0L145.0 102.0"/><path class="f" pathLength="1" d="M40.0 120.0L167.5 120.0"/><path class="a n" pathLength="1" d="M386 36H548A14 14 0 0 1 562 50V88A14 14 0 0 1 548 102H428L406 122V102H386A14 14 0 0 1 372 88V50A14 14 0 0 1 386 36Z"/><path class="f" pathLength="1" d="M392.0 60.0L542.0 60.0"/><path class="f" pathLength="1" d="M392.0 78.0L482.0 78.0"/><path class="l n" pathLength="1" d="M410 300H546A14 14 0 0 1 560 314V352A14 14 0 0 1 546 366H452L430 386V366H410A14 14 0 0 1 396 352V314A14 14 0 0 1 410 300Z"/><path class="f" pathLength="1" d="M416.0 324.0L540.0 324.0"/><path class="f" pathLength="1" d="M416.0 342.0L502.8 342.0"/><path class="a n" pathLength="1" d="M44 340H166A14 14 0 0 1 180 354V392A14 14 0 0 1 166 406H146L146 426L124 406H44A14 14 0 0 1 30 392V354A14 14 0 0 1 44 340Z"/><path class="f" pathLength="1" d="M50.0 364.0L138.0 364.0"/><path class="f" pathLength="1" d="M50.0 382.0L160.0 382.0"/></svg></span>
+    </a></li>
+  </ul>
+  </section>
+
+  <!-- Quiénes somos -->
+
+  <!-- Áreas de especialización -->
+  <section class="sec ind" id="industrias">
+    <div class="ind__head reveal">
+      <h2 class="h2">Sectores que confían en nosotros</h2>
+    </div>
+    <div class="chips-run chips-run--pc reveal">
+      <div class="chips-row">
+        <ul class="chips"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li></ul>
+      </div>
+      <div class="chips-row chips-row--rev">
+        <ul class="chips"><li class="c-dlav">Alimentos y bebidas</li><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-dlav">Alimentos y bebidas</li><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-dlav">Alimentos y bebidas</li><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-dlav">Alimentos y bebidas</li><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-dlav">Alimentos y bebidas</li><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul>
+        <ul class="chips" aria-hidden="true"><li class="c-dlav">Alimentos y bebidas</li><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul>
+      </div>
+    </div>
+    <div class="chips-run chips-run--cel reveal">
+<div class="chips-row"><ul class="chips"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li></ul><ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li></ul><ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li></ul><ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li></ul><ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li></ul><ul class="chips" aria-hidden="true"><li class="c-lav">Financiero y bancario</li><li>Minería</li><li class="c-pink">Energía</li><li class="c-olive">Hidrocarburos</li><li>Tecnología</li><li class="c-dlav">Salud</li></ul></div>
+<div class="chips-row chips-row--rev"><ul class="chips"><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li><li class="c-dlav">Alimentos y bebidas</li></ul><ul class="chips" aria-hidden="true"><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li><li class="c-dlav">Alimentos y bebidas</li></ul><ul class="chips" aria-hidden="true"><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li><li class="c-dlav">Alimentos y bebidas</li></ul><ul class="chips" aria-hidden="true"><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li><li class="c-dlav">Alimentos y bebidas</li></ul><ul class="chips" aria-hidden="true"><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li><li class="c-dlav">Alimentos y bebidas</li></ul><ul class="chips" aria-hidden="true"><li>Farmacéutico</li><li class="c-orange">Seguros</li><li>Manufactura</li><li class="c-blue">Agropecuario</li><li>Acuacultura y pesca</li><li class="c-dlav">Alimentos y bebidas</li></ul></div>
+<div class="chips-row"><ul class="chips"><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul><ul class="chips" aria-hidden="true"><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul><ul class="chips" aria-hidden="true"><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul><ul class="chips" aria-hidden="true"><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul><ul class="chips" aria-hidden="true"><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul><ul class="chips" aria-hidden="true"><li>Comercio</li><li class="c-orange">Automotriz</li><li>Transporte y logística</li><li class="c-blue">Telecomunicaciones</li><li>Infraestructura</li><li class="c-lav">Gremios</li><li class="c-pink">Turismo</li></ul></div>
+    </div>
+  </section>
+
+
+
+  <!-- Cierre CTA -->
+  <section class="sec cta" id="contacto">
+    <h2 class="reveal">En un entorno cambiante <span>se necesitan soluciones estratégicas.</span></h2>
+    <form class="form reveal" id="contact-form" method="post" novalidate>
+      <label>Nombre<input type="text" name="nombre" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="err-nombre"><span class="form__err" id="err-nombre" aria-live="polite"></span></label>
+      <label>Correo<input type="email" name="correo" autocomplete="email" required maxlength="254" inputmode="email" aria-describedby="err-correo"><span class="form__err" id="err-correo" aria-live="polite"></span></label>
+      <label class="full">¿En qué te podemos ayudar?<textarea name="mensaje" rows="3" required minlength="10" maxlength="2000" aria-describedby="err-mensaje"></textarea><span class="form__err" id="err-mensaje" aria-live="polite"></span></label>
+      <!-- Trampa anti-spam: invisible para personas; si un bot la llena, el envío se descarta -->
+      <div class="hp" aria-hidden="true"><label>No llenar este campo<input type="text" name="empresa_web" tabindex="-1" autocomplete="off"></label></div>
+      <label class="form__check"><input type="checkbox" name="acepto" required aria-describedby="err-acepto"><span>Acepto el <a href="#">Aviso de Privacidad y el tratamiento de mis datos</a>.<span class="form__err" id="err-acepto" aria-live="polite"></span></span></label>
+      <button class="btn btn--night" type="submit">Contáctanos</button>
+      <p class="form__status" id="form-status" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand">
+      <img src="assets/keyword-blanco.svg" alt="Keyword" width="124" height="54">
+      <p>Líderes de asesoría del entorno político, económico, normativo y de comunicación estratégica.</p>
+    </div>
+    <div class="offices">
+      <div class="office">
+        <h3>Ecuador</h3>
+        <p>Catalina Aldaz N34-155 y Portugal, Quito</p>
+        <p><a href="tel:+59323820620">+593 02 3820620</a></p>
+        <p><a class="mail" href="mailto:info@keyword.com.ec">info@keyword.com.ec</a></p>
+      </div>
+      <div class="office">
+        <h3>México</h3>
+        <p>Av. Tamaulipas 141, Piso 5, CDMX</p>
+        <p><a class="mail" href="mailto:info@keyword.com.ec">info@keyword.com.ec</a></p>
+      </div>
+      <div class="office">
+        <h3>Costa Rica</h3>
+        <p>Oficentro La Sabana, Edificio 2</p>
+        <p><a href="tel:+50640016275">+506 4001 6275</a></p>
+        <p><a class="mail" href="mailto:info@keywordca.com">info@keywordca.com</a></p>
+      </div>
+    </div>
+  </div>
+  <ul class="foot__nav">
+    <li><a href="sobre-keyword.html">Somos Keyword</a></li>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="https://keywordgroup.com.mx/" target="_blank" rel="noopener noreferrer">Keyword México</a></li>
+    <li><a href="https://www.keywordca.com/" target="_blank" rel="noopener noreferrer">Keyword Costa Rica</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="https://ec.linkedin.com/company/keywordecuador" target="_blank" rel="noopener">LinkedIn</a></li>
+  </ul>
+  <div class="foot__legal">
+    <ul>
+      <li><a href="#">Aviso de Privacidad / Tratamiento de Datos</a></li>
+    </ul>
+    <span>© 2026 Keyword</span>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
