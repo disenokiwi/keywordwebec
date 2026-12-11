@@ -1212,6 +1212,7 @@ html body .dg .s{fill-opacity:.07}
 :root{--t:clamp(16px,1.2vw,19px);--t2:clamp(15px,1.05vw,16.5px)}
 html body#kw .hero--video h1{font-size:clamp(38px,5.4vw,92px)}
 html body#kw .hero--video .btn{background:var(--pink);color:#fff}
+@media (max-width:900px){html body#kw .hero--video .hv__side{border-top:0;padding-top:0}}
 html body#kw .hero--video .hv__bar{border-top:0;padding-top:0}
 html body#kw .hero--video .hv__toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html body#kw .sv-acc .sv-acc__title:before{background:var(--c)}
